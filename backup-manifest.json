@@ -1,0 +1,12 @@
+{
+  "created": "2026-11-04_21-27",
+  "versions": [
+    "nexus-live",
+    "nexus-live/frontend/legacy",
+    "nexus-voice-design",
+    "nexus-os"
+  ],
+  "database": "SQLite online snapshot",
+  "full_files": 32230,
+  "full_uncompressed_bytes": 10582862854
+}

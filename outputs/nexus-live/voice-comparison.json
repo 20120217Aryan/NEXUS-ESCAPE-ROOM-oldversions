@@ -1,0 +1,15 @@
+{
+  "text": "I am here, investigator. Let's examine what the records can actually prove.",
+  "whisperspeech": {
+    "load_seconds": 3.65,
+    "generation_seconds": 15.3,
+    "audio_seconds": 4.99,
+    "total_seconds": 22.06,
+    "success": true
+  },
+  "device": "CPU / 4 threads; Qwen kept on the laptop GPU",
+  "kokoro": {
+    "generation_seconds": 2.03,
+    "audio_seconds": 4.69
+  }
+}

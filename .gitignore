@@ -1,0 +1,8 @@
+*.sqlite3
+*.sqlite3-*
+*.db
+.env
+.env.*
+node_modules/
+__pycache__/
+.venv/

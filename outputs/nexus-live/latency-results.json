@@ -1,0 +1,17 @@
+{
+  "measuredAt": "2026-10-28",
+  "measurements": [
+    {
+      "question": "Why does ice float on water?",
+      "firstVoiceSeconds": 3.32,
+      "timing": "Last reply: text 0.44s · first voice 3.30s",
+      "answer": "“Ice floats on water because it's less dense than liquid water.”"
+    },
+    {
+      "question": "What is my objective?",
+      "firstVoiceSeconds": 1.57,
+      "timing": "Last reply: text 0.01s · first voice 1.54s",
+      "answer": "“Find the exact time Voss died. Read all three records, match the medical finding to the security log, and enter a time as HH:MM.”"
+    }
+  ]
+}

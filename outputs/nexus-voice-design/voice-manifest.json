@@ -1,0 +1,58 @@
+{
+  "engine": "Kokoro ONNX",
+  "voice": "af_heart",
+  "speed": 0.98,
+  "offline": true,
+  "cues": {
+    "welcome": {
+      "seconds": 12.05,
+      "sample_rate": 24000,
+      "sha256": "ab17ebba0e2ebe707e92230cf80b7dd57a4df29e474257017084b918282dc5d6"
+    },
+    "hint": {
+      "seconds": 9.72,
+      "sample_rate": 24000,
+      "sha256": "cd539e0d86fba017bc06e8e53d05cf40e409e5a162d8f29d51532ae448a8dda8"
+    },
+    "medical": {
+      "seconds": 7.42,
+      "sample_rate": 24000,
+      "sha256": "5b141c6f2b818e28436df694c580e74e738181fa13e9d492f03847266dbc4142"
+    },
+    "alibi": {
+      "seconds": 7.86,
+      "sample_rate": 24000,
+      "sha256": "dc1796e0c9393770c4f7f57da47d0343398ec1bc5e9757e5fe6deec9e39215c1"
+    },
+    "success": {
+      "seconds": 10.86,
+      "sample_rate": 24000,
+      "sha256": "11d4dc1493c9c06aca66826213017719add68eca7a35759cb3901d4d4ca3f848"
+    },
+    "reject": {
+      "seconds": 7.53,
+      "sample_rate": 24000,
+      "sha256": "83180f1058004f27eea0b6ed188174639b63e53fc5942bd8b2ebe1cea2fb4fad"
+    },
+    "inspect": {
+      "seconds": 7.09,
+      "sample_rate": 24000,
+      "sha256": "c961f4cdbefd46b7503c5c601b0e52fd6795ba1d823011eb2d16536d5628fbf9"
+    },
+    "unknown": {
+      "seconds": 11.7,
+      "sample_rate": 24000,
+      "sha256": "cef7cdcdb2dc626ebd25a4585627a07b27be20e6dc4ab953556c0787a170b8e4"
+    },
+    "timeout": {
+      "seconds": 8.16,
+      "sample_rate": 24000,
+      "sha256": "4f5fcafc536f3fca5a7ca21154a217cac239f50165f08b8153d4a3f94f3e3020"
+    },
+    "inactive": {
+      "seconds": 6.8,
+      "sample_rate": 24000,
+      "sha256": "37b119025edb3ccba1a68eef4eb66b4bf7426b778a3ae92e4ee2152f7ae28f16"
+    }
+  }
+}

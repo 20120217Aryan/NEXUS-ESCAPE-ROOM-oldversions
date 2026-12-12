@@ -1,0 +1,26 @@
+NEXUS BACKUP
+Extract this ZIP completely before opening its launchers.
+
+START-OFFLINE.cmd starts the current AI app (Full Offline ZIP only).
+OPEN-EARLIER-DESIGN.cmd opens the earlier standalone HTML design.
+START-ORIGINAL-PROTOTYPE.cmd starts the original React demo (Full Offline only).
+
+Saved versions: outputs/nexus-live (current curved CRT), its frontend/legacy
+pre-retro source, outputs/nexus-voice-design (earlier HTML demo and screenshots),
+outputs/nexus-os (original React source and compiled dist).
+These are all versions still present on disk, not every overwritten edit.
+
+The Builds ZIP preserves source, compiled demo, screenshots and a consistent team
+database snapshot. Use the existing project runtime or Full Offline ZIP for AI.
+The Full Offline ZIP also preserves Python, installed environments, voice models,
+Ollama binaries and Qwen model files. No model/package downloads are needed for
+the default Qwen + Kokoro + Whisper stack on this Windows laptop.
+The optional WhisperSpeech environment is archived, but its relocation is not
+certified. Another computer may need Visual C++ runtime/GPU drivers and testing.
+
+Player: http://127.0.0.1:4180/ ; operator: http://127.0.0.1:4180/operator
+Default rehearsal keys: ATHENA / 409. Doorstep card: REWIND. Edit in operator desk.
+Team data: outputs/nexus-live/data/nexus.sqlite3. Raw microphone audio not saved.
+Close the server console to stop it. Keep extracted folders together.
+Stop an existing NEXUS server before testing a restored copy on the same port.
+The original working project is not modified by this backup.

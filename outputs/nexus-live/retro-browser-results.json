@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "session_id": "b1032c09-7cdc-43f7-b917-fe50ed8204dd",
+  "live": [
+    "password gate",
+    "boot",
+    "guide chat",
+    "three evidence inspections",
+    "notes persistence",
+    "hint",
+    "recovery card",
+    "wrong/right answers",
+    "reload resume",
+    "saved archive events"
+  ],
+  "fixtures": [
+    "audio RMS-driven mouth response",
+    "timeout collapse UI"
+  ],
+  "responsive": [
+    "1440x1000",
+    "390x844"
+  ],
+  "errors": []
+}

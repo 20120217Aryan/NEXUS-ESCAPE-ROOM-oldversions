@@ -1,0 +1,18 @@
+{
+  "contract": "docs/retro-design.md: recovered1997 workstation, offline AI/voice, two-key access, readable evidence, persistent team archive",
+  "targetViewports": ["1440x1000", "390x844"],
+  "accessibility": {"status":"pass","evidence":"Labelled controls and file inputs; visible focus; keyboard Enter opened settings and Escape closed it; reduced-motion emulation honored; actual denied-microphone fixture kept typed interaction available. Text/controls visually inspected in both palettes."},
+  "responsive": {"status":"pass","evidence":"1440x1000 and390x844 screenshots reviewed; no document horizontal overflow; mobile AI first and support windows stack. File actions remain reachable and desktop files can move."},
+  "contentStates": {
+    "loading":{"status":"pass","evidence":"Locked terminal and boot progress exercised; engine warming state exposed and UI explains initial startup."},
+    "empty":{"status":"pass","evidence":"No team creates no session until operator/player action; transcript empty state and operator select-team invitation present."},
+    "error":{"status":"pass","evidence":"Wrong keys/card/answer exercised; simulated model503 kept typed question for retry; zero page errors."},
+    "partial":{"status":"pass","evidence":"Text works with model/voice link unavailable; actual initial disconnected Ollama left case controls functional; voice off queue test passed."},
+    "success":{"status":"pass","evidence":"Full three-record plus card solve opened ending and archived successful outcome."},
+    "permission":{"status":"pass","evidence":"Simulated getUserMedia NotAllowedError displayed denial guidance; typed input stayed available. Physical microphone not accessed."}
+  },
+  "renderedEvidence":[
+    {"viewport":"1440x1000","artifact":"retro-desktop.png","observation":"Retro desktop with large dimensional face display, evidence rail, mission/card/hints and persistent timer."},
+    {"viewport":"390x844","artifact":"retro-mobile.png","observation":"AI-first mobile layout with stacked support windows and no horizontal page overflow."}
+  ]
+}
